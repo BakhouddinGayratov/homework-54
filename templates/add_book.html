@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <title>Add Book</title>
+</head>
+<body>
+
+<h2>Add Book</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Title:</label>
+    {{ form.title }}
+
+    <br><br>
+
+    <label>Author:</label>
+    {{ form.author }}
+
+    <br><br>
+
+    <label>Price:</label>
+    {{ form.price }}
+
+    <br><br>
+
+    <label>Published year:</label>
+    {{ form.published_year }}
+
+    <br><br>
+
+    <label>Category:</label>
+    {{ form.category }}
+
+
+    <button type="submit">Save</button>
+</form>
+
+</body>
+</html>

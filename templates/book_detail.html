@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>{{ book.title }} - Details</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .book-container { border: 1px solid #ccc; padding: 20px; max-width: 600px; }
+        h1 { color: #333; }
+        p { margin: 10px 0; }
+        .label { font-weight: bold; }
+        a { text-decoration: none; color: #007BFF; }
+    </style>
+</head>
+<body>
+
+<div class="book-container">
+    <h1>{{ book.title }}</h1>
+    <p><span class="label">Author:</span> {{ book.author }}</p>
+    <p><span class="label">Price:</span> {{ book.price }} sum</p>
+    {% if book.published_year %}
+        <p><span class="label">Published Year:</span> {{ book.published_year }}</p>
+    {% endif %}
+    <p><span class="label">Created At:</span> {{ book.created_at|date:"F j, Y, H:i" }}</p>
+
+    <br>
+    <a href="{% url 'book_list' %}">&larr; Back to Books List</a>
+</div>
+
+</body>
+</html>
